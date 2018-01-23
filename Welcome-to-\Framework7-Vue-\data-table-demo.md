@@ -39,7 +39,7 @@ Note: F7 use input name to store/restore data, so make sure you add different na
   </f7-list-item>
 ```
 
-### v-model not working for <f7-input>
+### v-model not working for \<f7-input>
 see above w/a.
 ```
 :value="user.password" @input="user.password = $event.target.value"
